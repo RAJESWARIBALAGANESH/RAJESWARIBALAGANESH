@@ -22,11 +22,15 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 **B.E. Electronics & Communication Engineering** — St. Joseph's College of Engineering, Chennai (2020–2024)
+<img align="right" width="310" src="./about-female_developer.png" alt="AI and Data Analytics Illustration" />
+
+- 🎓 **B.E. Electronics & Communication Engineering** — St. Joseph's College of Engineering, Chennai (2020–2024) | **CGPA: 8.56/10**
 - 📍 **Chennai, India** | 💼 **Open to AI/ML Engineer, Data Scientist & Data Analyst Roles**
 - 🚀 **AI/ML Engineer** with hands-on internship experience in **Python, SQL, Machine Learning, Deep Learning, and Business Intelligence**.
 - 📊 Built a strong analytical foundation through **SQL, Power BI, and Exploratory Data Analysis**, then scaled into building **Convolutional Neural Networks (CNNs), Artificial Neural Networks (ANNs), and Explainable Computer Vision pipelines**.
 - 🤖 Currently specializing in **Generative AI, Large Language Models (LLMs), and Multimodal AI workflows** to build practical, end-to-end applications.
+
+<br clear="right"/>
 
 ---
 
@@ -119,6 +123,13 @@
 
 ---
 
+#### 🔋 Machine Learning Framework for Lithium-Ion Aging Analysis
+**Tech Stack:** `Python` • `Artificial Neural Networks (ANN)` • `Random Forest` • `Feature Engineering`
+- Performed data preprocessing and feature engineering on battery degradation datasets to model performance decline.
+- Built predictive models using Artificial Neural Networks (ANN) and Random Forest algorithms to forecast lithium-ion battery aging and reliability.
+
+---
+
 ### 📊 Data Analytics & Business Intelligence
 
 #### 📈 Boardroom Business Intelligence Platform
@@ -129,10 +140,17 @@
 
 ---
 
-#### 📉 Customer Churn Analysis
+#### 📉 Customer Churn Analysis Dashboard
 **Tech Stack:** `Power BI` • `DAX` • `Power Query`
-- Built an interactive Power BI dashboard analyzing customer retention patterns and churn drivers.
+- Built an interactive Power BI dashboard analyzing customer retention patterns and churn drivers across segments.
 - Identified actionable opportunities to improve contract renewals and reduce customer attrition.
+
+---
+
+#### 🚲 Bike Sales Dashboard
+**Tech Stack:** `Microsoft Excel` • `PivotTables` • `PivotCharts` • `Slicers`
+- Built an interactive executive dashboard in Microsoft Excel using PivotTables, PivotCharts, and dynamic slicers.
+- Analyzed customer demographics, income patterns, and regional sales trends to support business reporting.
 
 ---
 
@@ -142,8 +160,8 @@
 | :--- | :--- |
 | **Generative AI** | Tech Panda Academy |
 | **Data Analytics Program (SQL, Power BI, Python, Excel)** | Zukun Academy |
-| **Tata Data Analytics Job Simulation** | Forage |
-| **Data Analytics Essentials** | Cisco Networking Academy |
+| **Tata Group Data Analytics Job Simulation** | Forage |
+| **Data Analytics Essentials & Programming Essentials in Python** | Cisco Networking Academy |
 | **Microsoft Power BI Bootcamp** | Udemy |
 | **Business English Communication** | Cambridge BEC |
 
@@ -151,10 +169,10 @@
 
 ## 🎓 Education
 
-| Degree | Institution | Year |
+| Degree | Institution | Score / Year |
 | :--- | :--- | :--- |
-| **B.E. Electronics & Communication Engineering** | St. Joseph's College of Engineering, Chennai | 2020 – 2024 |
-| **Higher Secondary Education** | St. Savio Matriculation Higher Secondary School | Completed |
+| **B.E. Electronics & Communication Engineering** | St. Joseph's College of Engineering, Chennai | **CGPA: 8.56 / 10** (2020 – 2024) |
+| **Higher Secondary & SSLC Education** | St. Savio Matriculation Higher Secondary School, Chennai | Completed |
 
 ---
 
