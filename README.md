@@ -22,7 +22,7 @@
 
 ## 👩‍💻 About Me
 
-<img align="right" width="310" src="./about-female_developer.png" alt="AI and Data Analytics Illustration" />
+<img align="right" width="310" src="./female_developer.png" alt="AI and Data Analytics Illustration" />
 
 - 🎓 **B.E. Electronics & Communication Engineering** — St. Joseph's College of Engineering, Chennai (2020–2024) | **CGPA: 8.56/10**
 - 📍 **Chennai, India** | 💼 **Open to AI/ML Engineer, Data Scientist & Data Analyst Roles**
